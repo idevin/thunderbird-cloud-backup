@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/readme-header.jpg" alt="thunderbird-cloud-backup header" width="100%"></p>
+
 # Cloud Backup
 
 Copy this profile’s mail to Nextcloud or Google Drive, then restore it into an empty profile. Cloud Backup encrypts the mailboxes before upload and stores them in a `ThunderbirdBackup` folder. The passphrase never leaves this computer. A lost passphrase makes the snapshots unreadable.
